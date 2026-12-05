@@ -41,6 +41,19 @@ The first successful physical hardware test achieved:
 |:--:|:--:|:--:|:--:|:--:|
 | **~1.55 kH/s** | **47** | **0** | **333** | **115200 baud** |
 
+<div align="center">
+
+| Firmware stage | Hashrate | Accepted | Rejected | Acceptance rate | Result |
+|---|---:|---:|---:|---:|---|
+| Early unstable run | 472.06 H/s | 224 | 214 | 51.14% | Unstable |
+| Short experimental run | 291.46 H/s | 2 | 0 | 100% | Sample too small |
+| Later experimental run | 289.45 H/s | 13 | 3 | 81.25% | Unstable |
+| First ground-up test | ~1.55 kH/s | 47 | 0 | 100% | Initial success |
+| **Extended ground-up test** | **~1.59 kH/s** | **355** | **0** | **100%** | **Stable test result** |
+
+</div>
+
+
 </div>
 
 The test used the **unmodified Official AVR Miner 4.3**. This was the first successful hardware run, not a guarantee of identical long-term results. Hashrate and share acceptance may vary with difficulty, pool conditions, firmware build, and hardware.
