@@ -52,6 +52,41 @@ The first successful physical hardware test achieved:
 | Intermediate stability test | ~1.59 kH/s | 355 | 0 | 100% | Stable |
 | **Extended overnight test** | **1.54 kH/s** | **3,262** | **7** | **99.79%** | **Strong long-duration stability** |
 
+## 🌙 Overnight stability test
+
+The ground-up firmware was tested continuously overnight using the unmodified
+Official Duino-Coin AVR Miner 4.3.
+
+| Test parameter | Measured result |
+|---|---:|
+| Hardware | BBC micro:bit v1.5 |
+| Host miner | Official AVR Miner 4.3 |
+| Rig identifier | `microbit test` |
+| Accepted shares | **3,262** |
+| Rejected shares | **7** |
+| Total submitted shares | **3,269** |
+| Acceptance rate | **99.79%** |
+| Rejection rate | **0.21%** |
+| Reported hashrate | **1.54 kH/s** |
+| Difficulty | **333** |
+| Pool latency | **62 ms** |
+| Pool | `rust-node-1` |
+| Algorithm | `DUCO-S1` |
+| Host-side modifications | **None** |
+
+The overnight run completed 3,269 share submissions, with 3,262 accepted and
+only 7 rejected. This corresponds to an acceptance rate of approximately
+99.79%.
+
+The internet connection available during the test was approximately 85 Mbps
+download and 8 Mbps upload. The few rejected shares may have resulted from
+temporary network congestion, latency variation, packet loss, pool timing, or
+stale jobs.
+
+Because no packet-level network trace was recorded, the exact cause of the
+7 rejected shares cannot be confirmed. However, the low 0.21% rejection rate
+across a full overnight run demonstrates strong real-world stability.
+
 </div>
 
 
