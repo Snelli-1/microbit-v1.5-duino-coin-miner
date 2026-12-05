@@ -48,8 +48,9 @@ The first successful physical hardware test achieved:
 | Early unstable run | 472.06 H/s | 224 | 214 | 51.14% | Unstable |
 | Short experimental run | 291.46 H/s | 2 | 0 | 100% | Sample too small |
 | Later experimental run | 289.45 H/s | 13 | 3 | 81.25% | Unstable |
-| First ground-up test | ~1.55 kH/s | 47 | 0 | 100% | Initial success |
-| **Extended ground-up test** | **~1.59 kH/s** | **355** | **0** | **100%** | **Stable test result** |
+| Initial ground-up test | ~1.55 kH/s | 47 | 0 | 100% | Initial success |
+| Intermediate stability test | ~1.59 kH/s | 355 | 0 | 100% | Stable |
+| **Extended overnight test** | **1.54 kH/s** | **3,262** | **7** | **99.79%** | **Strong long-duration stability** |
 
 </div>
 
