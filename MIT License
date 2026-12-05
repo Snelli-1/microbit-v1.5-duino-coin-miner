@@ -1,0 +1,36 @@
+MIT License
+
+Copyright (c) 2026 Bence Snellenpergel
+
+Project: BBC micro:bit v1.5 Duino-Coin Miner
+
+This project originated from Bence Snellenpergel's idea, hardware experiments,
+engineering direction, debugging decisions, and physical validation on a BBC
+micro:bit v1.5. Automated and AI-assisted development tools were used to
+support implementation, analysis, optimization, testing, and documentation.
+
+Special thanks to Eisberg for offering to review the code and help investigate
+the rejected-share problem, and to the Duino-Coin contributors and community
+for the official miner, protocol, documentation, and project resources.
+
+The acknowledgements above are informational. The software is licensed under
+the standard MIT License terms below.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
